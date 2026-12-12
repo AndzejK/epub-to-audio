@@ -1,0 +1,19 @@
+# Virtual environment
+tts-env/
+
+# Model files (large, download separately)
+*.onnx
+voices-v1.0.bin
+
+# Book text and generated output (copyrighted or large)
+*_text/
+*.mp3
+*.wav
+*.srt
+
+# Python and macOS junk
+__pycache__/
+*.pyc
+.DS_Store
+
+# Books
